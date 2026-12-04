@@ -1,6 +1,6 @@
 {
   "name": "emojer-cli",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "description": "Command line tool for emojer.",
   "main": "lib/index.js",
   "bin": {
